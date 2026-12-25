@@ -15,19 +15,19 @@
 
 
 # ================================================================
-# POLI LITE [v.5.2-BETA]
+# POLI LITE [v.5.3-BETA]
 # ================================================================
 
 Architectury API [Q]                | 13.0.11          | https://cdn.modrinth.com/data/lhGA9TYQ/versions/1IiqEQGl/architectury-13.0.11-neoforge.jar
 BadOptimizations [O]                | 3.0.1            | https://cdn.modrinth.com/data/g96Z4WVZ/versions/vMfAKInY/BadOptimizations-3.0.1-1.20.6-1.21.8.jar
-baguettelib [Q]                     | 2.0.3            | https://cdn.modrinth.com/data/OfKzpbRU/versions/guIAbyuH/baguettelib-1.21.1-NeoForge-2.0.3.jar
+baguettelib [Q]                     | 2.0.9            | https://cdn.modrinth.com/data/OfKzpbRU/versions/uo6luGMV/baguettelib-1.21.1-NeoForge-2.0.9.jar
 Chloride [O]                        | 2.0.3            | https://cdn.modrinth.com/data/yD9qW65f/versions/eQJPqx5j/chloride-NEOFORGE-mc1.21.1-v2.0.3.jar
 Cosmetic Armor Reworked [Q]         | 0.0.4            | https://cdn.modrinth.com/data/6cpT8CUC/versions/U6kExSSz/cosmeticarmorreworkedforked-neoforge-1.21.1-0.0.4.jar
 Create [Q]                          | 6.0.11           | https://github.com/lloy9d/polimods/raw/main/create-1.21.1-6.0.11.jar
 Create Aeronautics [Q]              | 1.3.3            | https://cdn.modrinth.com/data/oWaK0Q19/versions/demX2roU/create-aeronautics-bundled-1.21.1-1.3.3.jar
 Create Big Cannons [Q]              | 5.11.7           | https://cdn.modrinth.com/data/GWp4jCJj/versions/bOiDu0LS/createbigcannons-5.11.7%2Bmc.1.21.1.jar
 Create: Connected [Q]               | 1.3.3            | https://cdn.modrinth.com/data/Vg5TIO6d/versions/Xe7EqzfQ/create_connected-1.3.3-mc1.21.1.jar
-Create Deco [Q]                     | 2.1.3            | https://cdn.modrinth.com/data/sMvUb4Rb/versions/qrcMVoBD/createdeco-2.1.3.jar
+Create Deco [Q]                     | 2.2.0            | https://cdn.modrinth.com/data/sMvUb4Rb/versions/gpYsjYWc/createdeco-2.2.0.jar
 Create: Diesel Gen. [Q]             | 1.3.16           | https://cdn.modrinth.com/data/ZM3tt6p1/versions/yzsE99E2/createdieselgenerators-1.21.1-1.3.16.jar
 Create Food [Q]                     | 3.2.0            | https://cdn.modrinth.com/data/4HnO3el1/versions/EiBkEYIv/createfood-neoforge-1.21.1-3.2.0.jar
 Create Ironworks [Q]                | 4.0.3            | https://cdn.modrinth.com/data/FZb6dmQf/versions/91r9PehB/create_ironworks-4.0.3-neoforge-1.21.1.jar
@@ -41,9 +41,9 @@ Entity Culling [O]                  | 1.12.3           | https://cdn.modrinth.co
 Exposure [Q]                        | 1.9.21           | https://cdn.modrinth.com/data/hB899VmG/versions/tjX0GpFW/exposure-neoforge-1.21.1-1.9.21.jar
 Farmer's Delight [Q]                | 1.3.4            | https://cdn.modrinth.com/data/R2OftAxM/versions/XTVZDOol/FarmersDelight-1.21.1-1.3.4.jar
 FerriteCore [O]                     | 7.0.3            | https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar
-FTB Library [CF] [Q]                | 2101.1.35        | https://www.curseforge.com/api/v1/mods/404465/files/8569579/download
-FTB Quests [CF] [Q]                 | 2101.1.33        | https://www.curseforge.com/api/v1/mods/289412/files/8685244/download
-FTB Teams [CF] [Q]                  | 2101.1.10        | https://www.curseforge.com/api/v1/mods/404468/files/7878281/download
+FTB Library [CF] [Q]                | 2101.1.41        | https://www.curseforge.com/api/v1/mods/404465/files/10116940/download
+FTB Quests [CF] [Q]                 | 2101.1.42        | https://www.curseforge.com/api/v1/mods/289412/files/10412788/download
+FTB Teams [CF] [Q]                  | 2101.1.12        | https://www.curseforge.com/api/v1/mods/404468/files/9434081/download
 Gravestone [Q]                      | 1.0.40           | https://cdn.modrinth.com/data/RYtXKJPr/versions/rMGJpjaM/gravestone-neoforge-1.21.1-1.0.40.jar
 ImmediatelyFast [O]                 | 1.6.15           | https://cdn.modrinth.com/data/5ZwdcRci/versions/EJzmEPZV/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar
 Immersive Armors [Q]                | 1.7.6            | https://cdn.modrinth.com/data/eE2Db4YU/versions/B2YtQYCh/immersive_armors-1.7.6%2B1.21.1-neoforge.jar
@@ -58,7 +58,7 @@ LesRaisins Tactical Equipements [Q] | 0.4.3            | https://cdn.modrinth.co
 Let's Do Vinery [Q]                 | 1.5.6            | https://cdn.modrinth.com/data/1DWmBJVA/versions/NmoLFrhq/letsdo-vinery-neoforge-1.5.6.jar
 Lithium [O]                         | 0.15.4           | https://cdn.modrinth.com/data/gvQqBUqZ/versions/DDUrRVCA/lithium-neoforge-0.15.4%2Bmc1.21.1.jar
 #Luminum [Q]                        | 2.5.9            | https://github.com/lloy9d/polimods/raw/dev/luminum-2.5.9-neo.jar
-ModernFix [O]                       | 5.28.0           | https://cdn.modrinth.com/data/nmDcB62a/versions/bxqTIGhS/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar
+ModernFix [O]                       | 5.29.1           | https://cdn.modrinth.com/data/nmDcB62a/versions/ujMe59ec/modernfix-neoforge-5.29.1%2Bmc1.21.1.jar
 Packet Fixer [O]                    | 3.3.1            | https://cdn.modrinth.com/data/c7m1mi73/versions/2C41Q8WX/packetfixer-3.3.1-1.20.5-1.21.X-merged.jar
 PatPat [O]                          | 1.3.1            | https://cdn.modrinth.com/data/dw7LChq9/versions/VKC3j9lS/PatPat-1.3.1%2B1.21.1%2Bneoforge.jar
 Player Animation Lib [Q]            | 2.0.4            | https://cdn.modrinth.com/data/gedNE4y2/versions/HJZB6bmA/player-animation-lib-forge-2.0.4%2B1.21.1.jar
@@ -67,13 +67,13 @@ ReloadLess [O]                      | 1.1              | https://github.com/lloy
 ResourcePackCached [O]              | 1.3.0            | https://cdn.modrinth.com/data/d4phKsx2/versions/o1jVogzd/rpc-1.3.0%2B1.21-1.21.11-neoforge.jar
 Rhino [Q]                           | 2101.2.8         | https://cdn.modrinth.com/data/sk9knFPE/versions/SqkDvOLG/rhino-2101.2.8-build.91.jar
 Ritchies Projectile Lib [Q]         | 2.1.2            | https://cdn.modrinth.com/data/B3pb093D/versions/hZ6B2Z0x/ritchiesprojectilelib-2.1.2%2Bmc.1.21.1-neoforge.jar
-Sable [Q]                           | 2.0.6            | https://cdn.modrinth.com/data/T9PomCSv/versions/fg9dTRz9/sable-neoforge-1.21.1-2.0.6.jar
+Sable [Q]                           | 2.0.7            | https://cdn.modrinth.com/data/T9PomCSv/versions/vmXpTRHT/sable-neoforge-1.21.1-2.0.7.jar
 Self Expression [Q]                 | 2.22a            | https://cdn.modrinth.com/data/yv3OK08E/versions/rkbv62gk/selfexpression-2.22a-neoforge-1.21.1.jar
 Simple Voice Chat [O]               | 2.6.28           | https://cdn.modrinth.com/data/9eGKb6K1/versions/1xbK8gcD/voicechat-neoforge-1.21.1-2.6.28.jar
-Sodium [O]                          | 0.8.13           | https://cdn.modrinth.com/data/AANobbMI/versions/uMOpc5uV/sodium-neoforge-0.8.13%2Bmc1.21.1.jar
+Sodium [O]                          | 0.8.15           | https://cdn.modrinth.com/data/AANobbMI/versions/npJ9iftz/sodium-neoforge-0.8.15%2Bmc1.21.1.jar
 Sophisticated Backpacks [Q]         | 3.26.27.2292     | https://cdn.modrinth.com/data/TyCTlI4b/versions/vhkbiwCN/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar
-Sophisticated Core [Q]              | 1.5.51.2541      | https://cdn.modrinth.com/data/nmoqTijg/versions/MeaGiakb/sophisticatedcore-1.21.1-1.5.51.2541.jar
-TACZ [Q]                            | 1.1.8-hotfix-r6  | https://cdn.modrinth.com/data/OypNE65K/versions/wPvGWIj9/tacz-neoforge-1.21.1-1.1.8-hotfix-r6.jar
+Sophisticated Core [Q]              | 1.5.52.2544      | https://cdn.modrinth.com/data/nmoqTijg/versions/1LO8b7wj/sophisticatedcore-1.21.1-1.5.52.2544.jar
+TACZ [Q]                            | 1.2.0-hotfix2    | https://cdn.modrinth.com/data/SzzJttH8/versions/ynVt8gti/tacz-neoforge-1.21.1-1.2.0-hotfix2.jar
 Talk Balloons [Q]                   | 1.5.4            | https://cdn.modrinth.com/data/l3tS9WUS/versions/SIZaJpOq/TalkBalloons-neoforge-1.5.4%2B1.21.1.jar
 Tracks Plus [Q]                     | 1.0.6b7          | https://cdn.modrinth.com/data/E8eHF2Yl/versions/qUDRhHla/tracks_plus-1.0.6b7.jar
 Xaero's Minimap [O]                 | 26.6.0           | https://cdn.modrinth.com/data/1bokaNcj/versions/irjR7dHk/xaerominimap-neoforge-1.21.1-26.6.0.jar
@@ -81,16 +81,16 @@ Xaero's World Map [O]               | 1.47.0           | https://cdn.modrinth.co
 
 
 # ================================================================
-# POLI FUSION [v.5.2-BETA] — ДОДАТКОВІ МОДИ
+# POLI FUSION [v.5.3-BETA] — ДОДАТКОВІ МОДИ
 # ================================================================
 
 3D Skin Layers [O]                  | 1.12.0           | https://cdn.modrinth.com/data/zV5r3pPn/versions/OoBtZ9io/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar
-AmbientSounds [O]                   | 6.4.0            | https://cdn.modrinth.com/data/fM515JnW/versions/GD4tf1mz/AmbientSounds_NEOFORGE_v6.4.0_mc1.21.1.jar
+AmbientSounds [O]                   | 6.4.1            | https://cdn.modrinth.com/data/fM515JnW/versions/T5hbW7m4/AmbientSounds_NEOFORGE_v6.4.1_mc1.21.1.jar
 AppleSkin [O]                       | 3.0.9            | https://cdn.modrinth.com/data/EsAfCjCV/versions/uAKA6Laj/appleskin-neoforge-mc1.21-3.0.9.jar
 Chat Animation [O]                  | 1.3.5            | https://cdn.modrinth.com/data/DnNYdJsx/versions/ObpFSVJe/chatanimation-neoforge-1.3.5%2Bmc1.21.jar
 Chat Heads [O]                      | 0.15.7           | https://cdn.modrinth.com/data/Wb5oqrBJ/versions/ZPylso9i/chat_heads-0.15.7-neoforge-1.21.jar
 CreativeCore [O]                    | 2.13.59          | https://cdn.modrinth.com/data/OsZiaDHq/versions/Z1K0Wxbf/CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar
-Cupboard [CF] [O]                   | 4.0              | https://www.curseforge.com/api/v1/mods/326652/files/8623569/download
+Cupboard [CF] [O]                   | 4.4              | https://www.curseforge.com/api/v1/mods/326652/files/10414983/download
 Don't Punch My TACZ [O]             | 0.5.3-beta.1     | https://cdn.modrinth.com/data/BdT7bXL2/versions/QF0y4jO8/dont-punch-my-tacz-v0.5.3-beta.1-1.21.1-neo.jar
 Farsight [CF] [O]                   | 5.8              | https://www.curseforge.com/api/v1/mods/495693/files/9364832/download
 Highlighter [O]                     | 1.1.11           | https://cdn.modrinth.com/data/cVNW5lr6/versions/AsQ0Y2G9/Highlighter-1.21-neoforge-1.1.11.jar
@@ -98,13 +98,15 @@ Iceberg [O]                         | 1.3.3            | https://cdn.modrinth.co
 Iris Shaders [O]                    | 1.8.14-beta.1    | https://cdn.modrinth.com/data/YL57xq9U/versions/KduFYu4t/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar
 Item Borders [O]                    | 1.2.5            | https://cdn.modrinth.com/data/b1fMg6sH/versions/WjErgKWV/ItemBorders-1.21-neoforge-1.2.5.jar
 LambDynamicLights [O]               | 4.8.12           | https://cdn.modrinth.com/data/yBW8D80W/versions/bOIG2u1l/lambdynamiclights-4.8.12%2B1.21.1.jar
-MRU [O]                             | 1.0.41           | https://cdn.modrinth.com/data/SNVQ2c0g/versions/Kpai1paZ/mru-1.0.41%2B1.21.1-neoforge.jar
+MRU [O]                             | 1.0.48           | https://cdn.modrinth.com/data/SNVQ2c0g/versions/Cnyc5Slp/mru-1.0.48%2B1.21.1-neoforge.jar
 Presence Footsteps [O]              | 1.12.0-beta.1    | https://cdn.modrinth.com/data/JIEwmDVI/versions/f3SxKzof/PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar
 Prism [O]                           | 1.0.11           | https://cdn.modrinth.com/data/1OE8wbN0/versions/kMcz2lDj/Prism-1.21.1-neoforge-1.0.11.jar
 Punchy [O]                          | 3.2c             | https://cdn.modrinth.com/data/8aoMKplv/versions/UdhuOSin/punchy-3.2c-neoforge-1.21.1.jar
 Punchy Moves [O]                    | 1.1              | https://cdn.modrinth.com/data/mzgtK8pY/versions/v5lZ9SXt/punchy-moves-1.1-neoforge-1.21.1.jar
 Remove Reloading Screen [O]         | 5.0.11           | https://cdn.modrinth.com/data/ZP7xHXtw/versions/1W53KOea/rrls-5.0.11%2Bmc1.21.1-forge.jar
 Sound Physics Remastered [O]        | 1.5.5            | https://cdn.modrinth.com/data/qyVF9oeo/versions/FzWntP3D/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar
-Sounds [O]                          | 2.4.22           | https://cdn.modrinth.com/data/ZouiUX7t/versions/kti7i9SG/sounds-2.4.22%2Blts%2B1.21.1-neoforge.jar
-Talking Heads [O]                   | 1.1.4            | https://cdn.modrinth.com/data/Os35nfkh/versions/oneqXTGJ/talking-heads-1.1.4%2B1.21.1%2Bneoforge.jar
+Sounds [O]                          | 2.8.0            | https://cdn.modrinth.com/data/ZouiUX7t/versions/E2ombJFd/sounds-2.8.0%2B1.21.1-neoforge.jar
+Talking Heads [O]                   | 1.2.0            | https://cdn.modrinth.com/data/Os35nfkh/versions/vOxzkbiG/talking-heads-1.2.0%2B1.21.1%2Bneoforge.jar
 YetAnotherConfigLib [O]             | 3.8.2            | https://cdn.modrinth.com/data/1eAoo2KR/versions/7TVdVtxF/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar
+
+# RP_FUSION Fluid & Foolish | 1.0.2 | https://cdn.modrinth.com/data/fQdwNxte/versions/I5GDSl0i/Fluid%20%26%20Foolish%201.0.2.zip
